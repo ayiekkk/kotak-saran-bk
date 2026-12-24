@@ -1,0 +1,80 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    /* Primary */
+    --color-primary: #525A92;
+    --color-primary-container: #293681;
+    --color-on-primary: #FFFFFF;
+    --color-on-primary-container: #96A3F5;
+    --color-primary-fixed: #DEE0FF;
+    --color-on-primary-fixed: #000F5D;
+    --color-primary-fixed-dim: #BBC3FF;
+    --color-on-primary-fixed-variant: #33408B;
+
+    /* Secondary */
+    --color-secondary: #1554C8;
+    --color-secondary-container: #3B6EE3;
+    --color-on-secondary: #FFFFFF;
+    --color-on-secondary-container: #FEFCFF;
+    --color-secondary-fixed: #DAE2FF;
+    --color-on-secondary-fixed: #001849;
+    --color-secondary-fixed-dim: #B3C5FF;
+    --color-on-secondary-fixed-variant: #003FA3;
+
+    /* Tertiary */
+    --color-tertiary: #1C57BB;
+    --color-tertiary-container: #3E71D5;
+    --color-on-tertiary: #FFFFFF;
+    --color-on-tertiary-container: #FEFCFF;
+    --color-tertiary-fixed: #D9E2FF;
+    --color-on-tertiary-fixed: #001945;
+    --color-tertiary-fixed-dim: #B0C6FF;
+    --color-on-tertiary-fixed-variant: #00429B;
+
+    /* Error */
+    --color-error: #BA1A1A;
+    --color-on-error: #FFFFFF;
+    --color-error-container: #FFDAD6;
+    --color-on-error-container: #93000A;
+
+    /* Background & Surface */
+    --color-background: #FBF8FF;
+    --color-on-background: #1B1B20;
+    --color-surface: #FBF8FF;
+    --color-on-surface: #1B1B20;
+    --color-surface-tint: #4C58A5;
+    --color-surface-variant: #E2E1EF;
+    --color-on-surface-variant: #454651;
+
+    /* Surface Container */
+    --color-surface-dim: #DBD9E0;
+    --color-surface-bright: #FBF8FF;
+    --color-surface-container-lowest: #FFFFFF;
+    --color-surface-container-low: #F5F2FA;
+    --color-surface-container: #EFEDF4;
+    --color-surface-container-high: #E9E7EE;
+    --color-surface-container-highest: #E4E1E9;
+
+    /* Outline */
+    --color-outline: #767682;
+    --color-outline-variant: #C6C5D3;
+
+    /* Inverse */
+    --color-inverse-surface: #303035;
+    --color-inverse-on-surface: #F2EFF7;
+    --color-inverse-primary: #BBC3FF;
+
+    /* Other */
+    --color-shadow: #000000;
+    --color-scrim: #000000;
+}
+
+@layer base {
+    body {
+        @apply bg-background text-on-background;
+        @apply font-sans
+    }
+}
